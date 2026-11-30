@@ -7,7 +7,7 @@ use Drupal\name_prepopulate\NamePrepopulateHelper;
 /**
  * Implements hook_entity_prepare_form().
  */
-function name_prepopulate_entity_prepare_form(EntityInterface $entity, $operation, \Drupal\Core\Form\FormStateInterface $form_state) {
+function name_prepopulate_entity_prepare_form(EntityInterface $entity, $operation, FormStateInterface $form_state) {
   $nameField = 'name';
 
   $types = ['contact_message'];
